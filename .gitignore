@@ -1,0 +1,13 @@
+# Development folders
+.agent/
+.claude/
+.vscode/
+
+# Source assets (too large for git)
+assets and brand info/
+screens for gemini/
+maralba coming soon/
+
+# Misc
+context.md
+coming-soon.html
